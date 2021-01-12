@@ -39,12 +39,28 @@ build cái gì mà liên quan tới các ngành chính phủ thì phải xin gi�
 ### 10. Creating an AWS account
 vào homepage nhấn vào button màu cam =)) ... 
 
-điền thông tin -> nhập creadit -> verify phone 
+điền thông tin -> nhập credit -> verify phone 
 
-###
+### 11. Billing preferences, Budgets and alarms 
+ tuỳ chọn thanh toán, thiết lập ngân sách, budgets 
 
-###
-###
+Billing preferences: thiết lập các thông số thanh toán, hoá đơn, detail billing report
+
+Budgets: thiết lập ngân sách theo ngày tháng. và thông báo theo điều kiên qua mail
+có time bắt đầu.
+
+alert: sử dụng cloudwatch để theo dõi billing và thông báo qua topic, sns, arn. 
+
+chỉ có tại us-east-1 n.virginia
+ 
+
+### 12. Change IAM use sign-in link
+thay đổi, cá nhân hoá sign in link
+
+
+### active MFA on root account
+bật xác minh 2 bước ở root account.
+
 ###
 ###
 ###
